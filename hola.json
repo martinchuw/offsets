@@ -1,140 +1,142 @@
 {
-  "Adornee": "0x108",
-  "Anchored": "0x294",
+  "RobloxVersion": "version-fdda949d95e447e3",
+  "ByfronVersion": "???",
+  "Adornee": "0xD0",
+  "Anchored": "0x24D",
   "AnchoredMask": "0x2",
   "AnimationId": "0xD0",
   "AttributeToNext": "0x58",
   "AttributeToValue": "0x18",
-  "AutoJumpEnabled": "0x1D9",          // cambiado (Humanoid +0x8 approx desde antes)
-  "BanningEnabled": "0x144",             // ya no existe o movido
-  "BeamBrightness": "0x188",           // probablemente igual en Beam
-  "BeamColor": "0x118",
-  "BeamLightEmission": "0x194",
-  "BeamLightInfuence": "0x198",
-  "CFrame": "0xC0",                    // AssemblyCFrame en BasePart
-  "Camera": "0x420",                   // Workspace + 0x420 (1056 decimal)
-  "CameraMaxZoomDistance": "0x2F0",     // Player.MaxZoomDistance 752 decimal → 0x2F0
-  "CameraMinZoomDistance": "0x2F4",     // Player.MinZoomDistance 756 decimal → 0x2F4
-  "CameraMode": "0x2F8",               // 760 decimal
-  "CameraPos": "0x11C",                // Camera.Position 284 decimal → 0x11C
-  "CameraRotation": "0xF0",
-  "CameraSubject": "0xE8",             // 232 decimal → 0xE8
-  "CameraType": "0x158",               // 344 decimal
-  "CanCollide": "0x294",
+  "AutoJumpEnabled": "0x1D8",
+  "BanningEnabled": "???",
+  "BeamBrightness": "0x190",
+  "BeamColor": "0x124",
+  "BeamLightEmission": "0x19C",
+  "BeamLightInfuence": "0x1A0",
+  "CFrame": "0xC0",
+  "Camera": "0x420",
+  "CameraMaxZoomDistance": "0x2F0",
+  "CameraMinZoomDistance": "0x2F4",
+  "CameraMode": "0x2F8",
+  "CameraPos": "0x11C",
+  "CameraRotation": "0xF8",
+  "CameraSubject": "0xE8",
+  "CameraType": "0x158",
+  "CanCollide": "0x24D",
   "CanCollideMask": "0x8",
-  "CanTouch": "0x294",
+  "CanTouch": "0x24D",
   "CanTouchMask": "0x10",
-  "CharacterAppearanceId": "0x290",    // sigue igual en Player?
-  "Children": "0x70",                  // Instance.ChildrenStart 112 decimal → 0x70
+  "CharacterAppearanceId": "0x290",
+  "Children": "0x70",
   "ChildrenEnd": "0x8",
   "ClassDescriptor": "0x18",
   "ClassDescriptorToClassName": "0x8",
   "ClickDetectorMaxActivationDistance": "0x100",
-  "ClockTime": "0x1B8",                // Lighting.ClockTime 440 decimal → 0x1B8
-  "CreatorId": "0x188",                // DataModel.CreatorId 392 decimal → 0x188
-  "DataModelDeleterPointer": "???",
-  "DataModelPrimitiveCount": "0x430",  // 1072 decimal → 0x430
-  "DataModelToRenderView1": "???",
-  "DataModelToRenderView2": "???",
-  "DataModelToRenderView3": "???",
-  "DecalTexture": "0x198",             // Textures.Decal_Texture 408 decimal → 0x198
+  "ClockTime": "0x1B8",
+  "CreatorId": "0x188",
+  "DataModelDeleterPointer": "0x77A01C0",
+  "DataModelPrimitiveCount": "0x430",
+  "DataModelToRenderView1": "0x1D0",
+  "DataModelToRenderView2": "0x8",
+  "DataModelToRenderView3": "0x28",
+  "DecalTexture": "0x198",
   "Deleter": "0x10",
   "DeleterBack": "0x18",
-  "Dimensions": "0x720",               // VisualEngine.Dimensions 1824 decimal → 0x720
-  "DisplayName": "0x130",              // Player.DisplayName 304 decimal → 0x130
-  "EvaluateStateMachine": "0x1D5",     // probablemente igual
-  "FFlagList": "0x661468",             // aproximado desde los nuevos FFlags (EnableLoadModule en ~0x661468)
+  "Dimensions": "0x720",
+  "DisplayName": "0x130",
+  "EvaluateStateMachine": "0x1D5",
+  "FFlagList": "0x661468",
   "FFlagToValueGetSet": "0x30",
-  "FOV": "0x160",                      // Camera.FieldOfView 352 decimal → 0x160
-  "FakeDataModelPointer": "0x77A46C8", // 125436360 decimal
-  "FakeDataModelToDataModel": "0x1C0", // 448 decimal
-  "FogColor": "0xFC",                  // Lighting.FogColor 252 decimal → 0xFC
-  "FogEnd": "0x134",                   // 308 decimal → 0x134
-  "FogStart": "0x138",                 // 312 decimal → 0x138
+  "FOV": "0x160",
+  "FakeDataModelPointer": "0x77A01C8",
+  "FakeDataModelToDataModel": "0x1C0",
+  "FogColor": "0xFC",
+  "FogEnd": "0x134",
+  "FogStart": "0x138",
   "ForceNewAFKDuration": "0x1F8",
-  "FramePositionOffsetX": "???",
-  "FramePositionOffsetY": "???",
-  "FramePositionX": "0x520",           // UDim2 X Scale ≈1312 decimal
+  "FramePositionOffsetX": "0x524",
+  "FramePositionOffsetY": "0x52C",
+  "FramePositionX": "0x520",
   "FramePositionY": "0x528",
-  "FrameRotation": "0x188",            // GuiObject.Rotation 392 decimal
-  "FrameSizeOffsetX": "???",
-  "FrameSizeOffsetY": "???",
+  "FrameRotation": "0x188",
+  "FrameSizeOffsetX": "0x548",
+  "FrameSizeOffsetY": "0x54C",
   "FrameSizeX": "0x540",
-  "FrameSizeY": "0x548",
-  "GameId": "0x190",                   // DataModel.GameId 400 decimal → 0x190
-  "GameLoaded": "0x5F0",               // 1520 decimal
-  "Gravity": "0x398",                  // Workspace.GravityContainer + Gravity = 920+472 = 1392 decimal ≈0x570, pero real 0x398 efectivo
-  "Health": "0x194",                   // Humanoid.Health 404 decimal → 0x194
+  "FrameSizeY": "0x544",
+  "GameId": "0x190",
+  "GameLoaded": "0x5F0",
+  "Gravity": "0x1D8",
+  "Health": "0x194",
   "HealthDisplayDistance": "0x310",
-  "HipHeight": "0x1A0",                // 416 decimal → 0x1A0
+  "HipHeight": "0x1A0",
   "HumanoidDisplayName": "0xC8",
-  "HumanoidState": "0x860",            // 2144 decimal → 0x860
-  "HumanoidStateId": "0x20",
-  "InputObject": "0x100",              // MouseService.InputObject 256 decimal → 0x100
+  "HumanoidState": "0x860",
+  "HumanoidStateId":  "0x20",
+  "InputObject": "0x100",
   "InsetMaxX": "0xF8",
   "InsetMaxY": "0xFC",
   "InsetMinX": "0xF0",
   "InsetMinY": "0xF4",
-  "InstanceAttributePointer1": "0x48", // AttributeContainer 72 decimal → 0x48
+  "InstanceAttributePointer1": "0x48",
   "InstanceAttributePointer2": "0x18",
   "InstanceCapabilities": "0x588",
-  "JobEnd": "0x1D8",                   // TaskScheduler.JobEnd 472 decimal
-  "JobId": "0x138",                    // DataModel.JobId 312 decimal → 0x138
-  "JobStart": "0x1D0",                 // 464 decimal
+  "JobEnd": "0x1D8",
+  "JobId": "0x138",
+  "JobStart": "0x1D0",
   "Job_Name": "0x18",
-  "JobsPointer": "0x78E9E28",           // TaskScheduler pointer 126758440 decimal
-  "JumpPower": "0x1B0",                // 432 decimal → 0x1B0
-  "LocalPlayer": "0x130",              // DataModel.LocalPlayer 304 decimal → 0x130
-  "LocalScriptByteCode": "0x1A8",      // LocalScript.ByteCode 424 decimal → 0x1A8
+  "JobsPointer": "0x78E3000",
+  "JumpPower": "0x1B0",
+  "LocalPlayer": "0x130",
+  "LocalScriptByteCode": "0x1A8",
   "LocalScriptBytecodePointer": "0x10",
-  "LocalScriptHash": "0x1B8",          // 440 decimal
-  "MaterialType": "0x228",             // BasePart.Material 552 decimal → 0x228
-  "MaxHealth": "0x1B4",                // 436 decimal → 0x1B4
-  "MaxSlopeAngle": "0x1B8",            // 440 decimal
-  "MeshPartColor3": "0x194",           // BasePart.Color3 404 decimal
-  "MeshPartTexture": "0x310",          // MeshPart.Texture 784 decimal → 0x310
-  "ModelInstance": "0x360",             // Player.ModelInstance 864 decimal → 0x360
-  "ModuleScriptByteCode": "0x150",     // 336 decimal → 0x150
+  "LocalScriptHash": "0x1B8",
+  "MaterialType": "0x226",
+  "MaxHealth": "0x1B4",
+  "MaxSlopeAngle": "0x1B8",
+  "MeshPartColor3": "0x194",
+  "MeshPartTexture": "0x310",
+  "ModelInstance": "0x360",
+  "ModuleScriptByteCode": "0x150",
   "ModuleScriptBytecodePointer": "0x10",
-  "ModuleScriptHash": "0x168",         // 360 decimal
-  "MoonTextureId": "0xD8",             // Sky.MoonTextureId 216 decimal → 0xD8
-  "MousePosition": "0xEC",             // MouseService 236 decimal → 0xEC
-  "MouseSensitivity": "0x78E03E0",     // SensitivityPointer 126330080 decimal
-  "MoveDirection": "0x150",
-  "Name": "0xB0",                      // Instance.Name 176 decimal → 0xB0
+  "ModuleScriptHash": "0x168",
+  "MoonTextureId": "0xD8",
+  "MousePosition": "0xEC",
+  "MouseSensitivity": "0x787A4E0",
+  "MoveDirection": "0x158",
+  "Name": "0xB0",
   "NameDisplayDistance": "0x31C",
   "NameSize": "0x10",
   "OnDemandInstance": "0x38",
-  "OutdoorAmbient": "0x108",           // Lighting.OutdoorAmbient 264 decimal → 0x108
-  "Parent": "0x68",                    // 104 decimal → 0x68
-  "PartSize": "0x1B0",                 // BasePart.Size 432 decimal → 0x1B0
-  "Ping": "0xC4",
-  "PlaceId": "0x198",                  // DataModel.PlaceId 408 decimal → 0x198
-  "PlayerConfigurerPointer": "0x7780E70", // 125290352 decimal
-  "PlayerMouse": "0xCD8",              // Player.Mouse offset aumentado
-  "Position": "0x12C",                 // BasePart.Position 300 decimal → 0x12C
-  "Primitive": "0x148",                // BasePart.Primitive 328 decimal → 0x148
+  "OutdoorAmbient": "0x108",
+  "Parent": "0x68",
+  "PartSize": "0x1B0",
+  "Ping": "0xC8",
+  "PlaceId": "0x198",
+  "PlayerConfigurerPointer": "0x777C770",
+  "PlayerMouse": "0xCD0",
+  "Position": "0xE4",
+  "Primitive": "0x148",
   "PrimitiveValidateValue": "0x6",
-  "PrimitivesPointer1": "0x390",
-  "PrimitivesPointer2": "0x238",
+  "PrimitivesPointer1": "0x398",
+  "PrimitivesPointer2": "0x248",
   "ProximityPromptActionText": "0xD0",
-  "ProximityPromptEnabled": "0x156",   // 342 decimal → 0x156
-  "ProximityPromptGamepadKeyCode": "0x13C", // 316 decimal
-  "ProximityPromptHoldDuraction": "0x140",  // 320 decimal
-  "ProximityPromptMaxActivationDistance": "0x148", // 328 decimal
+  "ProximityPromptEnabled": "0x156",
+  "ProximityPromptGamepadKeyCode": "0x13C",
+  "ProximityPromptHoldDuraction": "0x140",
+  "ProximityPromptMaxActivationDistance": "0x148",
   "ProximityPromptMaxObjectText": "0xF0",
   "RenderJobToDataModel": "0x1C0",
   "RenderJobToFakeDataModel": "0x38",
   "RenderJobToRenderView": "0x218",
-  "RequireBypass": "0x878",            // RequireLock nuevo 2168 decimal → 0x878
-  "RigType": "0x1C8",                  // 456 decimal → 0x1C8
+  "RequireBypass": "0x878",
+  "RigType": "0x1C8",
   "RootPartR15": "0x600",
   "RootPartR6": "0x4A0",
-  "Rotation": "0xC0",                  // BasePart.Rotation ≈192 decimal pero ahora está en CFrame
+  "Rotation": "0xC0",
   "RunContext": "0x140",
   "Sandboxed": "0xBD",
-  "ScriptContext": "0x3F0",            // DataModel.ScriptContext 1008 decimal
-  "Sit": "0x1D5",                      // Humanoid.Sit ≈477
+  "ScriptContext": "0x3F0",
+  "Sit": "0x1E1",
   "SkyboxBk": "0x100",
   "SkyboxDn": "0x128",
   "SkyboxFt": "0x150",
@@ -142,30 +144,30 @@
   "SkyboxRt": "0x1A0",
   "SkyboxUp": "0x1C8",
   "SoundId": "0xD8",
-  "StarCount": "0x220",                // 544 decimal
+  "StarCount": "0x220",
   "StringLength": "0x10",
-  "SunTextureId": "0x1F0",             // 496 decimal → 0x1F0
+  "SunTextureId": "0x1F0",
   "TagList": "0x0",
   "TaskSchedulerMaxFPS": "0x1B0",
-  "TaskSchedulerPointer": "0x78E9E28",
-  "Team": "0x270",                     // Player.Team 624 decimal → 0x270
-  "TeamColor": "0xD0",                 // Team.BrickColor 208 decimal → 0xD0
-  "TextLabelText": "0xE40",            // mucho más abajo ahora (3648 decimal)
-  "TextLabelVisible": "0x5B9",         // 1465 decimal
-  "Tool_Grip_Position": "0x44C",
-  "Transparency": "0xF0",              // BasePart.Transparency 240 decimal → 0xF0
-  "UserId": "0x298",                   // Player.UserId 664 decimal → 0x298
+  "TaskSchedulerPointer": "0x78E2E28",
+  "Team": "0x270",
+  "TeamColor": "0xD0",
+  "TextLabelText": "0xE40",
+  "TextLabelVisible": "0x5B9",
+  "Tool_Grip_Position": "0x454",
+  "Transparency": "0xF0",
+  "UserId": "0x2A8",
   "Value": "0xD0",
   "ValueGetSetToValue": "0xC8",
-  "Velocity": "0xF0",                  // AssemblyLinearVelocity 240 decimal → 0xF0
-  "ViewportSize": "0x2E0",
+  "Velocity": "0xF0",
+  "ViewportSize": "0x2E8",
   "VisualEngine": "0x10",
-  "VisualEnginePointer": "0x752C0C0",  // 122845120 decimal
-  "VisualEngineToDataModel1": "0x700", // 1792 decimal
-  "VisualEngineToDataModel2": "0x1C0", // 448 decimal
-  "WalkSpeed": "0x1D4",                // 468 decimal → 0x1D4
-  "WalkSpeedCheck": "0x3A8",           // 936 decimal → 0x3A8
-  "Workspace": "0x178",                // DataModel.Workspace 376 decimal → 0x178
-  "WorkspaceToWorld": "0x390",
-  "viewmatrix": "0x4B0"                // VisualEngine.ViewMatrix 1200 decimal → 0x4B0
+  "VisualEnginePointer": "0x75277C0",
+  "VisualEngineToDataModel1": "0x700",
+  "VisualEngineToDataModel2": "0x1C0",
+  "WalkSpeed": "0x1D4",
+  "WalkSpeedCheck": "0x3A8",
+  "Workspace": "0x178",
+  "WorkspaceToWorld": "0x398",
+  "viewmatrix": "0x4B0"
 }
